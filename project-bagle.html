@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAGLE | Dex Bhadra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,500;1,300&family=Raleway&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="canvas header">
+      <a class="name" href="index.html">Dex Bhadra</a>
+      <span class="tag">Astrophysicist?</span>
+      <a class="silly" href="https://dexbhadra.neocities.org/" target="_blank" rel="noopener">Silly Button (IP)</a>
+      <nav aria-label="Site">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="quotes.html">Quotes</a></li>
+          <li><a href="projects.html" class="on">Projects</a></li>
+          <li><a href="github-projects.html">GitHub Projects</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="canvas" style="height:2596px">
+      <div class="t" style="left:140px;top:53px;width:990px;"><h1 style="font-size:100px;line-height:140px;text-align:center">Binary Objects in the  BAGLE Microlensing Package.</h1></div>
+      <div class="t" style="left:150px;top:526px;width:472px;"><p style="font-size:20px;line-height:32px;text-align:justify">Gravitational microlensing is almost like a cosmic funhouse mirror effect, where light from a distant source becomes brighter as it passes behind a gravitational lens. The binary  models I developed were for both sources and lenses (at point and finite approximations); they enable joint-fitting of photometric and astrometric datasets. I also briefly worked on including triple lens systems.</p><p style="font-size:20px;line-height:32px;text-align:justify">&nbsp;</p><p style="font-size:20px;line-height:32px;text-align:justify">With data from the Nancy Grace Roman Space Telescope (Roman), my additions to BAGLE will enable robust joint photometric and astrometric fitting of high-cadence binary microlensing data, allowing us to study the prevalence of black hole populations in the Milky Way and to break degeneracies plaguing photometry-only microlensing. Furthermore, BAGLE’s ability to fit photometry and astrometry has made it a valuable software for the Roman Galactic Exoplanet Survey (RGES) to use in their Galactic Bulge Time Domain Survey (GBTDS). This has allowed me to collaborate with the RGES Project Infrastructure Team (PIT) to compare BAGLE’s performance against four other microlensing packages used regularly in the PIT’s event-modeling pipeline, helping us understand the efficacy of different microlensing codes for Roman simulations of black hole and exoplanetary nature.</p><p style="font-size:20px;line-height:32px;text-align:justify">&nbsp;</p><p style="font-size:20px;line-height:32px">I've put my favorite figure from the research on the right. It's a centroid-shift map that helps visualize the region where we expect the lensed and unlensed source positions to differ most. While this kind of astrometry isn't novel, I don't think I've ever seen a figure like this from other microlensing packages or the microlensing community in general. Perhaps it is because other packages and microlensers focus on using this technique to find exoplanets. In contrast, BAGLE was developed as part of a black hole microlensing pipeline for the Roman GBTDS and upcoming Gaia Data Releases; astrometry is much more crucial in this case.</p><p style="font-size:20px;line-height:32px">&nbsp;</p><p style="font-size:20px;line-height:32px">Under the figure, there are two animations:</p><p style="font-size:20px;line-height:32px">&nbsp;</p><ol style="font-size:20px;line-height:32px"><li>The first is a small animation showing the movement of two binary lenses and a single source moving across the sky. The animation includes the lensed images to show the impact of the binary lenses on the source's astrometric positions.</li><li>The second is a finite-source, binary-lens event with orbital motion. I've also highlighted the caustics/critical curves. These are regions in the source and lens planes (respectively) where the source's amplification approaches infinity. </li></ol><p style="font-size:20px;line-height:32px">&nbsp;</p><p style="font-size:20px;line-height:32px">I also have a tattoo on my left arm of Sisyphus pushing a piece of bagel up the slope :)</p></div>
+      <img class="img" src="images/bagle-centroid.png" alt="" style="left:654px;top:526px;width:476px;height:452px" loading="lazy">
+      <video class="img" src="media/bagle-binary-lens.mp4" style="left:654px;top:1083px;width:476px;height:174px" autoplay loop muted playsinline></video>
+      <video class="img" src="media/bagle-finite-source.mp4" style="left:652px;top:1372px;width:478px;height:478px" autoplay loop muted playsinline></video>
+      <a class="btn" href="https://iopscience.iop.org/article/10.3847/1538-4357/ae5701" target="_blank" rel="noopener" style="left:150px;top:2279px;width:980px;height:128px;background:rgb(27, 179, 255);border-radius:999px"><span>Read Paper 1!</span></a>
+      <a class="btn" href="https://iopscience.iop.org/article/10.3847/1538-3881/ae665b" target="_blank" rel="noopener" style="left:156px;top:2460px;width:973px;height:128px;background:rgb(27, 179, 255);border-radius:999px"><span>Read Paper 2!</span></a>
+    </main>
+
+    <footer class="canvas footer">
+      <div class="rule"></div>
+      <span class="orcid">ORCID</span>
+      <a class="orcid-id" href="https://orcid.org/0009-0002-6097-9030" target="_blank" rel="noopener">0009-0002-6097-9030</a>
+    </footer>
+  </div>
+  <script src="fit.js"></script>
+</body>
+</html>
